@@ -1,0 +1,44 @@
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+:root{
+    --light-color: #FFFCE1;
+    --dark-color: #0E100F;
+    --green-color: #0E8D37;
+    --pink-color: #FE9D91;
+    --orange-color: #F78509;
+    --teal-color: #06BAE2;
+    --blue-color: #2E5CE8;
+    --mint-color: #ABFF84;
+    --border-color: #CFD8DC;
+}
+
+.element {
+    overflow-y: scroll;      
+    scrollbar-width: none;   
+    -ms-overflow-style: none;
+}
+
+.element::-webkit-scrollbar {
+    display: none;          
+}
+
+.bordered{
+    border: 2px solid #0E100F;
+}
+
+.hover-orange:hover{
+    color: #F78509;
+    transition: 0.3s ease-in-out;
+}
+
+.unifraktur{
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}   
+
+.black-white{
+    filter: grayscale(100%);
+}
